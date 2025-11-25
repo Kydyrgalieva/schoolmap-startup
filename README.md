@@ -1,0 +1,2 @@
+# schoolmap-startup
+startup
